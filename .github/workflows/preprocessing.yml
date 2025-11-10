@@ -31,7 +31,6 @@ jobs:
         pip install pandas numpy scikit-learn
 
     - name: Run Preprocessing Script
-      working-directory: ./Eksperimen_SML_Clavino
       run: |
         python preprocessing/automate_clavino.py
 
