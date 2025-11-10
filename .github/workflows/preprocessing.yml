@@ -40,8 +40,8 @@ jobs:
       run: |
         git config user.name "github-actions[bot]"
         git config user.email "github-actions[bot]@users.noreply.github.com"
-        git add Eksperimen_SML_Clavino/preprocessing/preprocess_dataset/train_preprocessed.csv \
-                Eksperimen_SML_Clavino/preprocessing/preprocess_dataset/test_preprocessed.csv
+        git add preprocessing/preprocess_dataset/train_preprocessed.csv \
+                preprocessing/preprocess_dataset/test_preprocessed.csv
         git diff --cached --quiet || git commit -m "[AUTO] Update: Processed Datasets"
         git push
 
@@ -50,5 +50,5 @@ jobs:
       with:
         name: preprocessed-datasets
         path: |
-          Eksperimen_SML_Clavino/preprocessing/preprocess_dataset/train_preprocessed.csv
-          Eksperimen_SML_Clavino/preprocessing/preprocess_dataset/test_preprocessed.csv
+          preprocessing/preprocess_dataset/train_preprocessed.csv
+          preprocessing/preprocess_dataset/test_preprocessed.csv
