@@ -33,7 +33,7 @@ jobs:
     - name: Run Preprocessing Script
       working-directory: ./Eksperimen_SML_Clavino
       run: |
-        python preprocessing/automate_rahfi.py
+        python preprocessing/automate_clavino.py
 
     - name: Commit and Push Processed Dataset to Repository
       env:
